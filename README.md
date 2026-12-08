@@ -1,3 +1,5 @@
+# This was made by GLM 5.4, you may study, fork or use it. must retain the MIT license. 
+
 # NaturalNet
 
 **An experimental human-like AI model library for .NET 8** — inspired by [Cognify](https://github.com/fulldivers/cognify), built around one idea of its own: the **Natural Network**, a neural token-merger that learns to collapse word sequences into single phrase tokens, making chatting a simple lookup.
