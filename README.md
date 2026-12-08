@@ -1,4 +1,4 @@
-# This was made by GLM 5.4, you may study, fork or use it. must retain the MIT license. 
+## This was made by GLM 5.4, you may study, fork or use it. must retain the MIT license. 
 
 # NaturalNet
 
