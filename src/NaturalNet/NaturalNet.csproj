@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Description>Experimental human-like AI model library. Core feature: the Natural Network, a neural token-merger that learns to collapse word sequences such as "| im | just | walking |" into single phrase tokens like "im just walking", making chat matching simple dictionary lookups. Includes a Cognify-style Mind kit (personality, memory, emotion, reasoning, goals, thinking, learning) and a GGUF-style binary export format (.nnb).</Description>
+    <PackageId>NaturalNet</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>NaturalNet contributors</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>ai;nlp;chatbot;cognitive-architecture;tokenization;experimental;gguf</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="NaturalNet.Tests" />
+  </ItemGroup>
+
+</Project>
