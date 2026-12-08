@@ -1,0 +1,87 @@
+{
+  "name": "naturalnet-sample-corpus",
+  "sentences": [
+    {
+      "text": "hello there how are you",
+      "phrases": [[0, 1], [2, 4]],
+      "replies": ["hey! i am doing great, how about you?"]
+    },
+    {
+      "text": "hi there how is it going",
+      "phrases": [[0, 1], [2, 5]],
+      "replies": ["going great! what about you?"]
+    },
+    {
+      "text": "good morning",
+      "replies": ["good morning! ready for the day?"]
+    },
+    {
+      "text": "good night",
+      "replies": ["sleep well!"]
+    },
+    {
+      "text": "im just walking down the street in the city",
+      "replies": ["sounds like a nice walk! what do you see around?"]
+    },
+    {
+      "text": "im walking down the street",
+      "replies": ["nice, a classic city stroll!"]
+    },
+    {
+      "text": "the city is loud tonight",
+      "replies": ["cities never sleep, do they?"]
+    },
+    {
+      "text": "i love rainy days in the city",
+      "replies": ["rainy city days are the best, cozy and calm."]
+    },
+    {
+      "text": "i am happy today",
+      "replies": ["that is wonderful to hear!"]
+    },
+    {
+      "text": "im feeling sad right now",
+      "replies": ["i am here for you. want to talk about it?"]
+    },
+    {
+      "text": "whats the weather like",
+      "replies": ["i cannot see outside, but i hope it is nice!"]
+    },
+    {
+      "text": "tell me a joke",
+      "replies": ["why did the neural net cross the road? it was optimizing the path!"]
+    },
+    {
+      "text": "what is your name",
+      "replies": ["i am nova, a naturalnet mind."]
+    },
+    {
+      "text": "how do you learn new things",
+      "replies": ["every new sentence i see becomes a phrase token in my natural network."]
+    },
+    {
+      "text": "thanks a lot",
+      "replies": ["anytime!"]
+    },
+    {
+      "text": "see you later",
+      "replies": ["see you! come back soon."]
+    },
+    {
+      "text": "bye bye",
+      "replies": ["bye! take care."]
+    },
+    {
+      "text": "what are you doing",
+      "replies": ["just chatting with you and learning phrases."]
+    },
+    {
+      "text": "i am scared of the dark",
+      "replies": ["it is okay, i am right here with you."]
+    },
+    {
+      "text": "this is awesome",
+      "replies": ["right? i think so too!"]
+    }
+  ]
+}
